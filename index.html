@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reveal HealthTech GTM Strategy Brief · Vieu · July 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink:       #1A1818;
+    --ink-mid:   #3D3A3A;
+    --ink-soft:  #7A7575;
+    --rule:      #E2DFDC;
+    --paper:     #F8F6F3;
+    --white:     #FFFFFF;
+    --accent:    #7744FF;
+    --accent-lt: #EDE8FF;
+    --gold:      #B8892A;
+    --gold-lt:   #FDF5E4;
+    --red:       #C0392B;
+    --green:     #1D7A4A;
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans:  'DM Sans', system-ui, sans-serif;
+    --max:   860px;
+  }
+
+  html { font-size: 16px; }
+  body { font-family: var(--sans); background: var(--paper); color: var(--ink); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+
+  .page { max-width: var(--max); margin: 0 auto; padding: 0 40px 80px; }
+
+  /* Cover */
+  .cover { padding: 72px 0 56px; border-bottom: 1px solid var(--ink); margin-bottom: 56px; }
+  .cover-eyebrow { font-family: var(--sans); font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+  .cover-eyebrow::before { content: ''; display: block; width: 24px; height: 1.5px; background: var(--accent); }
+  .cover-title { font-family: var(--serif); font-size: clamp(44px, 6vw, 62px); line-height: 1.07; color: var(--ink); margin-bottom: 10px; }
+  .cover-title em { font-style: italic; color: var(--accent); }
+  .cover-sub { font-size: 17px; color: var(--ink-mid); font-weight: 300; margin-bottom: 36px; max-width: 560px; }
+  .cover-meta { display: flex; gap: 32px; flex-wrap: wrap; }
+  .cover-meta-item { display: flex; flex-direction: column; gap: 2px; }
+  .cover-meta-label { font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
+  .cover-meta-value { font-size: 13px; font-weight: 500; color: var(--ink); }
+
+  /* Sections */
+  .section { margin-bottom: 64px; }
+  .section + .section { padding-top: 48px; border-top: 1px solid var(--rule); }
+  .section-number { font-size: 10px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .section-title { font-family: var(--serif); font-size: 28px; line-height: 1.18; color: var(--ink); margin-bottom: 20px; }
+  .section-intro { font-size: 15px; color: var(--ink-mid); line-height: 1.7; max-width: 680px; margin-bottom: 28px; }
+
+  /* Stat strip */
+  .stat-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; margin-bottom: 40px; }
+  .stat-cell { background: var(--white); padding: 24px 22px; }
+  .stat-num { font-family: var(--serif); font-size: 36px; line-height: 1; color: var(--accent); margin-bottom: 6px; }
+  .stat-label { font-size: 12px; font-weight: 500; color: var(--ink-soft); line-height: 1.4; }
+
+  /* Pull quote */
+  .pull-quote { border-left: 3px solid var(--accent); padding: 16px 24px; background: var(--accent-lt); border-radius: 0 6px 6px 0; margin: 28px 0; }
+  .pull-quote p { font-family: var(--serif); font-size: 18px; line-height: 1.5; color: var(--ink); font-style: italic; }
+  .pull-quote cite { display: block; margin-top: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); font-style: normal; }
+
+  /* Cards */
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .cards.three { grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--white); border: 1px solid var(--rule); border-radius: 8px; padding: 22px 20px; }
+  .card-eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .card-title { font-family: var(--serif); font-size: 17px; line-height: 1.25; margin-bottom: 10px; color: var(--ink); }
+  .card-body { font-size: 13px; color: var(--ink-mid); line-height: 1.65; }
+  .card.accent-top { border-top: 3px solid var(--accent); }
+
+  /* Two-col */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .two-col.wide { grid-template-columns: 2fr 1fr; }
+
+  /* Tags */
+  .tag-group { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .tag { font-size: 11.5px; font-weight: 500; padding: 4px 12px; border-radius: 20px; background: var(--white); border: 1px solid var(--rule); color: var(--ink-mid); }
+  .tag.tier1 { background: var(--accent); color: var(--white); border-color: var(--accent); font-weight: 600; }
+  .tag.tier2 { background: var(--accent-lt); color: var(--accent); border-color: var(--accent); }
+
+  /* Tables */
+  .data-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+  .data-table th { text-align: left; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--white); background: var(--ink); padding: 10px 14px; border: none; }
+  .data-table td { padding: 10px 14px; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--ink-mid); line-height: 1.55; }
+  .data-table tr:last-child td { border-bottom: none; }
+  .data-table tr:nth-child(even) td { background: var(--white); }
+  .data-table tr:nth-child(odd) td { background: var(--paper); }
+  .data-table td strong { color: var(--ink); font-weight: 600; }
+
+  /* Priority list */
+  .priority-list { counter-reset: priority; list-style: none; }
+  .priority-list li { counter-increment: priority; display: grid; grid-template-columns: 88px 1fr; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--rule); align-items: start; }
+  .priority-list li:last-child { border-bottom: none; }
+  .priority-list li::before { content: counter(priority, decimal-leading-zero); font-family: var(--serif); font-size: 72px; color: var(--accent); line-height: 1; margin-top: 2px; }
+  .priority-item-title { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+  .priority-item-body { font-size: 13px; color: var(--ink-mid); line-height: 1.65; }
+
+  /* Timeline */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before { content: ''; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--rule); }
+  .timeline-item { position: relative; margin-bottom: 28px; }
+  .timeline-item:last-child { margin-bottom: 0; }
+  .timeline-dot { position: absolute; left: -25px; top: 4px; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--accent); background: var(--paper); z-index: 1; }
+  .timeline-dot.filled { background: var(--accent); }
+  .timeline-phase { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
+  .timeline-head { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+  .timeline-body { font-size: 13px; color: var(--ink-mid); line-height: 1.65; }
+
+  /* Vieu dark box */
+  .vieu-box { background: var(--ink); border-radius: 10px; padding: 32px 36px; color: var(--white); }
+  .vieu-box-label { font-size: 10px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+  .vieu-box h3 { font-family: var(--serif); font-size: 22px; color: var(--white); margin-bottom: 16px; line-height: 1.3; }
+  .vieu-box > p { font-size: 13.5px; color: rgba(255,255,255,0.72); line-height: 1.7; margin-bottom: 24px; }
+
+  /* Program objective pillars */
+  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 28px; }
+  .pillar { border: 1px solid rgba(255,255,255,0.18); border-radius: 6px; padding: 18px 16px; text-align: center; }
+  .pillar-text { font-size: 13.5px; font-weight: 600; color: var(--white); line-height: 1.35; }
+
+  /* Delivery matrix */
+  .del-matrix-wrap { position: relative; margin-top: 4px; }
+  .del-matrix { width: 100%; border-collapse: collapse; }
+  .del-matrix th { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 10px 12px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .del-matrix th.label-col { text-align: left; width: 60%; color: rgba(255,255,255,0.45); }
+  .del-matrix th.delivers-col { color: var(--accent); border-bottom: 2px solid var(--accent); }
+  .del-matrix th.access-col  { color: rgba(255,255,255,0.45); }
+  .del-matrix td { padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.07); vertical-align: middle; }
+  .del-matrix tr:last-child td { border-bottom: none; }
+  .del-matrix td.label-col { padding-left: 0; }
+  .del-matrix td.icon-col  { text-align: center; width: 20%; }
+  .row-num { display: inline-block; background: rgba(119,68,255,0.35); color: var(--accent); font-size: 10px; font-weight: 700; width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 4px; margin-right: 10px; flex-shrink: 0; }
+  .row-label-wrap { display: flex; align-items: flex-start; }
+  .row-label-inner { display: flex; flex-direction: column; }
+  .row-title { font-size: 13.5px; font-weight: 600; color: var(--white); margin-bottom: 2px; }
+  .row-desc  { font-size: 11.5px; color: rgba(255,255,255,0.5); line-height: 1.4; }
+  .mark-delivers { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 4px; border: 1.5px solid var(--accent); background: rgba(119,68,255,0.2); }
+  .mark-delivers svg { width: 12px; height: 12px; stroke: var(--accent); stroke-width: 2.5; fill: none; }
+  .mark-access { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 4px; border: 1.5px solid rgba(255,255,255,0.18); background: transparent; }
+  .mark-access svg { width: 6px; height: 6px; fill: rgba(255,255,255,0.35); stroke: none; }
+
+  /* Placeholder styling for figures to be confirmed */
+  .tbd { background: var(--gold-lt); color: var(--gold); border: 1px dashed var(--gold); border-radius: 4px; padding: 0 6px; font-family: var(--sans); font-size: 0.82em; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap; }
+
+  /* Footer */
+  .doc-footer { padding-top: 36px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-top: 64px; }
+  .footer-left { font-size: 12px; color: var(--ink-soft); line-height: 1.6; }
+  .footer-vieu { font-size: 22px; font-family: var(--serif); color: var(--ink-soft); }
+
+  @media print { body { background: white; } .page { padding: 0 0 48px; } .cover { padding: 48px 0 40px; } }
+  @media (max-width: 640px) {
+    .page { padding: 0 20px 60px; }
+    .cards, .cards.three, .two-col, .two-col.wide, .pillars { grid-template-columns: 1fr; }
+    .stat-strip { grid-template-columns: 1fr; }
+    .cover-title { font-size: 36px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:100; background:var(--white); border-bottom:1px solid var(--rule); padding:12px 40px; display:flex; gap:32px; flex-wrap:wrap; max-width:100%;">
+    <a href="#s01" style="font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); text-decoration:none;">Welcome</a>
+    <a href="#s02" style="font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); text-decoration:none;">Your Market Moment</a>
+    <a href="#s05" style="font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); text-decoration:none;">Target Market</a>
+    <a href="#s07" style="font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); text-decoration:none;">Getting Started</a>
+  </nav>
+
+
+  <!-- COVER -->
+  <div class="cover">
+    <div class="cover-eyebrow">GTM Strategy Brief</div>
+    <h1 class="cover-title">Reveal HealthTech<br><em>Go-to-Market</em><br>Strategy</h1>
+    <p class="cover-sub">A relationship-intelligence brief powered by Vieu, built on 9B executive relationships to turn Reveal's healthcare AI credibility into faster, warmer access to the right buying committees across healthcare and life sciences.</p>
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Prepared by</span>
+        <span class="cover-meta-value">Vieu</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Prepared for</span>
+        <span class="cover-meta-value">Reveal HealthTech</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Date</span>
+        <span class="cover-meta-value">July 2026</span>
+      </div>
+      <div class="cover-meta-item">
+        <span class="cover-meta-label">Engagement</span>
+        <span class="cover-meta-value">AWS BOX Tier 3 · <span class="tbd">TBD months</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 01 WELCOME + WHAT YOU GET + ENGAGEMENT PLAN -->
+  <div class="section" id="s01">
+    <h2 class="section-title">Welcome to the<br><em>AWS BOX Program</em></h2>
+    <p class="section-intro">Welcome aboard. Vieu is your go-to-market partner for this AWS BOX Tier 3 engagement. The program pairs AWS's co-sell infrastructure with Vieu's relationship intelligence, giving your team the fastest, most credible path into the healthcare and life-sciences accounts where Reveal's AI-transformation work lands best. Tier 3 is built around two headline capabilities — deep technographic intelligence and verified contact data — applied across your top 100 target accounts.</p>
+
+    <!-- Program banner -->
+    <div style="background: var(--ink); border-radius: 10px; padding: 28px 32px; margin-bottom: 36px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px;">
+      <div>
+        <div style="font-size:10px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">The Program</div>
+        <div style="font-family:'DM Serif Display',Georgia,serif; font-size:18px; color:#fff; line-height:1.25; margin-bottom:6px;">AWS BOX · Tier 3</div>
+        <div style="font-size:12px; color:rgba(255,255,255,0.55); line-height:1.6;">AWS co-sell via ACE Pipeline Manager. Technographics and verified contact enrichment across your top 100 target accounts.</div>
+      </div>
+      <div>
+        <div style="font-size:10px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">The Target</div>
+        <div style="font-family:'DM Serif Display',Georgia,serif; font-size:18px; color:#fff; line-height:1.25; margin-bottom:6px;"><span class="tbd">TBD ACE opps</span> · <span class="tbd">TBD days</span></div>
+        <div style="font-size:12px; color:rgba(255,255,255,0.55); line-height:1.6;">Pipeline targets to be confirmed with your team at kickoff, fueled by enriched leads and decision-maker contacts from day one.</div>
+      </div>
+      <div>
+        <div style="font-size:10px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">Your Partner</div>
+        <div style="font-family:'DM Serif Display',Georgia,serif; font-size:18px; color:#fff; line-height:1.25; margin-bottom:6px;">Vieu · Connect to Close</div>
+        <div style="font-size:12px; color:rgba(255,255,255,0.55); line-height:1.6;">A relationship-driven B2B enterprise sales platform. Vieu maps your network to the right accounts and the right people.</div>
+      </div>
+    </div>
+
+    <!-- What you will get — deliverables -->
+    <p style="font-size:12px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:16px;">What Vieu Delivers and When</p>
+    <div style="display:flex; flex-direction:column; gap:0; margin-bottom:36px;">
+
+      <div style="display:grid; grid-template-columns:160px 1fr; border:1px solid var(--rule); border-radius:8px 8px 0 0; overflow:hidden;">
+        <div style="background:var(--accent); padding:20px 18px; display:flex; flex-direction:column; justify-content:center;">
+          <div style="font-size:9px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.7); margin-bottom:6px;">Deliverable 01</div>
+          <div style="font-family:'DM Serif Display',Georgia,serif; font-size:17px; color:#fff; line-height:1.2;">Technographics</div>
+          <div style="font-size:11px; color:rgba(255,255,255,0.8); margin-top:8px; font-weight:600;">Top 100 accounts</div>
+        </div>
+        <div style="background:var(--white); padding:20px 22px;">
+          <div style="font-size:13.5px; font-weight:600; color:var(--ink); margin-bottom:6px;">See the tech that shapes your deal</div>
+          <div style="font-size:13px; color:var(--ink-mid); line-height:1.65;">For every target account, Vieu identifies the platforms that compete with or amplify Reveal's solutions — from data infrastructure and AI tooling to security and collaboration. Know who owns and who uses each one, with high-fidelity, people-level data you can verify, not vague signals.</div>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:160px 1fr; border:1px solid var(--rule); border-top:none; overflow:hidden;">
+        <div style="background:var(--ink); padding:20px 18px; display:flex; flex-direction:column; justify-content:center;">
+          <div style="font-size:9px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.5); margin-bottom:6px;">Deliverable 02</div>
+          <div style="font-family:'DM Serif Display',Georgia,serif; font-size:17px; color:#fff; line-height:1.2;">Verified Contact Details</div>
+          <div style="font-size:11px; color:rgba(255,255,255,0.65); margin-top:8px; font-weight:600;">Top 100 accounts</div>
+        </div>
+        <div style="background:var(--white); padding:20px 22px;">
+          <div style="font-size:13.5px; font-weight:600; color:var(--ink); margin-bottom:6px;">Higher delivery and connect rates</div>
+          <div style="font-size:13px; color:var(--ink-mid); line-height:1.65;">Multi-source enrichment across 7+ data providers means cleaner data, fewer bounces, and more real conversations. Layered bounce-verification runs before any contact is shared, and waterfall enrichment surfaces decision-makers and influencers single-source data would miss — deeper TAM coverage across each account.</div>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:160px 1fr; border:1px solid var(--rule); border-top:none; overflow:hidden;">
+        <div style="background:var(--ink); padding:20px 18px; display:flex; flex-direction:column; justify-content:center; border-top:1px solid rgba(255,255,255,0.08);">
+          <div style="font-size:9px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.5); margin-bottom:6px;">Deliverable 03</div>
+          <div style="font-family:'DM Serif Display',Georgia,serif; font-size:17px; color:#fff; line-height:1.2;">Warm Pathways</div>
+          <div style="font-size:11px; color:rgba(255,255,255,0.65); margin-top:8px; font-weight:600;">Weekly · From Day 1</div>
+        </div>
+        <div style="background:var(--white); padding:20px 22px;">
+          <div style="font-size:13.5px; font-weight:600; color:var(--ink); margin-bottom:6px;">Named connections your team can act on</div>
+          <div style="font-size:13px; color:var(--ink-mid); line-height:1.65;">For each target account, Vieu surfaces the strongest paths from your team's network to the right stakeholders: who the connection is, how they are related, what they share, and a suggested first message — so every outreach starts from a trusted connection rather than a cold email.</div>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:160px 1fr; border:1px solid var(--rule); border-top:none; border-radius:0 0 8px 8px; overflow:hidden;">
+        <div style="background:var(--ink); padding:20px 18px; display:flex; flex-direction:column; justify-content:center; border-top:1px solid rgba(255,255,255,0.08);">
+          <div style="font-size:9px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.5); margin-bottom:6px;">Deliverable 04</div>
+          <div style="font-family:'DM Serif Display',Georgia,serif; font-size:17px; color:#fff; line-height:1.2;">Stakeholder Maps</div>
+          <div style="font-size:11px; color:rgba(255,255,255,0.65); margin-top:8px; font-weight:600;">Per account</div>
+        </div>
+        <div style="background:var(--white); padding:20px 22px;">
+          <div style="font-size:13.5px; font-weight:600; color:var(--ink); margin-bottom:6px;">The full buying committee, mapped</div>
+          <div style="font-size:13px; color:var(--ink-mid); line-height:1.65;">Reveal's deals span clinical, data, IT, security, and business leaders. Vieu maps the likely buying committee for each account — decision-makers and influencers — so your team can orchestrate multi-threaded outreach instead of selling one contact at a time.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Stat strip -->
+    <div class="stat-strip" style="margin-bottom:36px;">
+      <div class="stat-cell">
+        <div class="stat-num">100</div>
+        <div class="stat-label">Target accounts covered<br>with technographics + verified contacts</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">7+</div>
+        <div class="stat-label">Enrichment data providers<br>with layered bounce verification</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num"><span class="tbd">TBD</span></div>
+        <div class="stat-label">ACE opportunities targeted<br>in the first <span class="tbd">TBD</span> days</div>
+      </div>
+    </div>
+
+    <!-- Engagement plan / capability matrix -->
+    <div class="vieu-box">
+      <div class="vieu-box-label">Vieu · AWS BOX Tier 3 Engagement</div>
+      <h3>Warm paths into the accounts that matter, backed by the full intelligence stack.</h3>
+      <p>Vieu maps your extended company network against your target account list to surface the warmest paths to VP-level and above stakeholders across healthcare and life sciences. Tier 3 layers deep technographic intelligence and multi-source verified contact data on top of that mapping, so every account comes with the context and the reachable people your team needs to act.</p>
+
+      <div class="pillars">
+        <div class="pillar"><div class="pillar-text">Fast track decision maker access</div></div>
+        <div class="pillar"><div class="pillar-text">Strategic account intelligence</div></div>
+        <div class="pillar"><div class="pillar-text">Stakeholder intelligence</div></div>
+      </div>
+
+      <div class="del-matrix-wrap">
+      <table class="del-matrix">
+        <thead>
+          <tr>
+            <th class="label-col"></th>
+            <th class="delivers-col">Vieu Delivers</th>
+            <th class="access-col">Your Access</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="label-col"><div class="row-label-wrap"><span class="row-num">01</span><div class="row-label-inner"><span class="row-title">Connection paths</span><span class="row-desc">Accelerate decision maker access using your company's full network</span></div></div></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+          </tr>
+          <tr>
+            <td class="label-col"><div class="row-label-wrap"><span class="row-num">02</span><div class="row-label-inner"><span class="row-title">Account plan</span><span class="row-desc">Deep account POV with contextual research aligned to your sales stages</span></div></div></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+          </tr>
+          <tr>
+            <td class="label-col"><div class="row-label-wrap"><span class="row-num">03</span><div class="row-label-inner"><span class="row-title">Stakeholder map &amp; org chart</span><span class="row-desc">Know the decision makers and influencers across all buying groups</span></div></div></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+          </tr>
+          <tr>
+            <td class="label-col"><div class="row-label-wrap"><span class="row-num">04</span><div class="row-label-inner"><span class="row-title">Opportunities</span><span class="row-desc">Identify trigger points where Vieu can drive outcomes for target accounts</span></div></div></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+          </tr>
+          <tr>
+            <td class="label-col"><div class="row-label-wrap"><span class="row-num">05</span><div class="row-label-inner"><span class="row-title">Technographics</span><span class="row-desc">Know who&#39;s using competitor or complementary tech, and in what context</span></div></div></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+          </tr>
+          <tr>
+            <td class="label-col"><div class="row-label-wrap"><span class="row-num">06</span><div class="row-label-inner"><span class="row-title">Verified contact details</span><span class="row-desc">Waterfall enrichment across multiple data vendors to maximize TAM coverage</span></div></div></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <p style="font-size:12px; color:rgba(255,255,255,0.5); margin-top:18px; font-style:italic; line-height:1.6;">Technographics, connection paths, and verified contacts are the core Tier 3 deliverables from Vieu. Account plans, stakeholder maps, and opportunity briefs are available for your team to run directly in the platform after training. Your access to Vieu continues throughout the engagement, giving you time to action every opportunity and keep pipelines moving. For additional services or extended work with the Vieu team directly, speak with your Vieu CS contact.</p>
+    </div>
+  </div>
+
+  <!-- 02 THE MARKET MOMENT -->
+  <div class="section" id="s02">
+    <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">Your Market Moment</div>
+    <h2 class="section-title">Here is what we found.</h2>
+    <p class="section-intro">Reveal HealthTech is at a classic post-raise inflection point. A $7.2M Series A in 2025 came with an explicit mandate to strengthen the sales network and reach more healthcare and life-sciences leaders, and 2026 has brought visible GTM expansion — BioCanvas content, AWS/Vespa.ai programming, and market-facing executive activity. That combination points to real urgency to build pipeline and executive access now, which is exactly where warm-intro GTM replaces slower cold outreach.</p>
+
+    <div class="stat-strip">
+      <div class="stat-cell">
+        <div class="stat-num">$7.2M</div>
+        <div class="stat-label">Series A raised in 2025<br>to scale AI healthcare solutions</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">20M+</div>
+        <div class="stat-label">Users served by Reveal's<br>published AWS-based AI platform</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">60,992</div>
+        <div class="stat-label">LinkedIn followers on a<br>51&ndash;200 employee company</div>
+      </div>
+    </div>
+
+    <div class="pull-quote">
+      <p>"The funding will help Reveal strengthen its sales network and extend its reach to more healthcare and life sciences leaders — while joining ECG Management Consultants' Cipher Collective, an AI partner network to transform care delivery."</p>
+      <cite>Vieu Account Intelligence · Reveal HealthTech Series A</cite>
+    </div>
+  </div>
+
+  <!-- 03 WHO THEY ARE -->
+  <div id="s03" style="padding-top:48px; margin-top:0; border-top:1px solid var(--rule);">
+    <h2 class="section-title">Our Understanding of Your Business</h2>
+    <p class="section-intro">This brief reflects our research into Reveal HealthTech before kickoff. The goal is to show our work and get alignment on where we have it right and where you will sharpen us.</p>
+
+    <div class="cards" style="margin-bottom: 24px;">
+      <div class="card accent-top">
+        <div class="card-eyebrow">Reveal HealthTech</div>
+        <div class="card-title">AI-First Healthcare &amp; Life Sciences Transformation Partner</div>
+        <div class="card-body">A specialized AI transformation partner for U.S. healthcare and life-sciences organizations. Listed on LinkedIn as IT Services &amp; IT Consulting, 51&ndash;200 employees (~84), privately held, headquartered in New York City (500 7th Ave, 8th Floor) with a broad India delivery footprint. AWS Advanced Tier Partner with a published AWS-based AI platform serving 20M+ users. Recently joined ECG Management Consultants' Cipher Collective AI partner network. Positioned around clinical-first, security-led AI across advisory, engineering, platforms, and enablement.</div>
+      </div>
+      <div class="card accent-top">
+        <div class="card-eyebrow">The Productizing Motion</div>
+        <div class="card-title">From Bespoke Services to Repeatable AI Offerings</div>
+        <div class="card-body">Reveal is moving from custom healthcare AI services toward repeatable, named offerings — <strong>BioCanvas</strong> (AI-powered patient-finding for clinical trials, spanning imaging, labs, and physician notes), <strong>PrismAI</strong> (turning unstructured clinical data into insight and building intelligent agents for workflow automation), <strong>CareIQ</strong>, and <strong>AI Lab</strong>. Published case studies cite $1M+ in biopharma cost savings and, separately, $1.5M annual savings identified within 30 days, 90% lower scheduling time, and a 15% EBITDA increase.</div>
+      </div>
+    </div>
+
+    <div style="background: var(--white); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 22px 24px; margin-bottom: 28px;">
+      <div style="font-size:10px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); margin-bottom:10px;">Where Reveal Is Positioned</div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
+        <div>
+          <div style="font-size:12px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:8px;">What is confirmed in Reveal's own materials</div>
+          <ul style="list-style:none; font-size:13px; color:var(--ink-mid); line-height:1.7;">
+            <li style="margin-bottom:6px; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:var(--green);">&#x2713;</span> AWS Advanced Tier Partner with ecosystem-led go-to-market (AWS/Vespa.ai, Genentech, Moderna, MaineHealth webinars)</li>
+            <li style="margin-bottom:6px; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:var(--green);">&#x2713;</span> Security-first framing: "HIPAA and SOC 2 aren't enough," Zero Trust for clinical AI</li>
+            <li style="padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:var(--green);">&#x2713;</span> Interoperability 2.0 and clinical-grade AI infrastructure as strategic themes</li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-size:12px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:8px;">The competitive set you sell against</div>
+          <p style="font-size:13px; color:var(--ink-mid); line-height:1.7;">Reveal competes with larger healthcare IT services players — CitiusTech, Persistent Systems, EPAM Systems, SoftServe, and ScienceSoft — and builds on AWS, Azure, and Databricks. That means buyers often weigh Reveal against established names, which raises the value of getting into the buying committee early, through trusted paths, before an incumbent locks the conversation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 GTM CHALLENGE -->
+  <div id="s04" style="padding-top:48px; margin-top:0; border-top:1px solid var(--rule);">
+    <h2 class="section-title">The GTM Challenge</h2>
+    <p class="section-intro">Reveal has strong delivery credibility and a productizing story that is landing. The constraint is the same place it stalls for most specialized AI partners: getting to the right people before the conversation is already happening with a larger incumbent. Healthcare and life-sciences buying is multi-stakeholder, trust-heavy, and long. Cold outreach into clinical, data, security, and executive sponsors rarely breaks through.</p>
+
+    <div class="two-col">
+      <div>
+        <table class="data-table">
+          <thead>
+            <tr><th>Where It Works</th><th>Where It Stalls</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Clinical-grade AI delivery and technical credibility</td><td>Reaching senior clinical, data, and transformation buyers early</td></tr>
+            <tr><td>Warm inbound via AWS co-sell and the Cipher Collective</td><td>Cold reach into multi-department interoperability and platform deals</td></tr>
+            <tr><td>Published proof points (BioCanvas, PrismAI, case studies)</td><td>Aligning IT, data, analytics, and business sponsors for consensus</td></tr>
+            <tr><td>Fresh Series A capital and a mandate to expand</td><td>Converting capital into qualified pipeline without scaling cold outbound</td></tr>
+            <tr><td>Ecosystem access (AWS, Genentech, Moderna, MaineHealth)</td><td>Operationalizing partner-sourced demand into ranked, workable accounts</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="pull-quote" style="margin-top:0">
+          <p>"Selling AI transformation into regulated healthcare accounts usually requires multi-stakeholder trust across clinical, operational, and executive buyers — which makes cold outbound inefficient and slow."</p>
+          <cite>Vieu Account Intelligence · Reveal HealthTech</cite>
+        </div>
+        <p style="font-size:13px; color: var(--ink-mid); line-height:1.7; margin-top:16px;">The goal is not to generate generic leads. It is to surface the right accounts with the right signals, identify the warm paths that already exist across your network, and give your team a prioritized, evidence-backed list to act on immediately.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 05 TARGET MARKET -->
+  <div id="s05" style="padding-top:48px; margin-top:0; border-top:1px solid var(--rule);">
+    <h2 class="section-title">Target Market &amp; Buyer Personas</h2>
+    <p class="section-intro">The go-to-market covers Reveal's core segments across healthcare and life sciences. The buying groups differ by segment, but the warm-path logic is identical: map the committee, find the trusted route, lead with relevant context. Personas and segments below are drawn directly from your ICP inputs.</p>
+
+    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Buyer Personas &mdash; C-Suite</p>
+    <div class="tag-group" style="margin-bottom:16px;">
+      <span class="tag tier1">Chief Product Officer</span>
+      <span class="tag tier1">Chief Commercial Officer</span>
+      <span class="tag tier1">CTO</span>
+      <span class="tag tier1">Chief AI Officer</span>
+      <span class="tag tier1">Chief Data Officer</span>
+    </div>
+    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Buyer Personas &mdash; VP &amp; Head Of</p>
+    <div class="tag-group" style="margin-bottom:16px;">
+      <span class="tag tier2">VP Product</span>
+      <span class="tag tier2">VP Engineering</span>
+      <span class="tag tier2">VP Data Science</span>
+      <span class="tag tier2">Head of AI</span>
+      <span class="tag tier2">Head of Product</span>
+      <span class="tag tier2">Head of Digital Health</span>
+    </div>
+    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Buyer Personas &mdash; Director</p>
+    <div class="tag-group" style="margin-bottom:24px;">
+      <span class="tag">Director of Product</span>
+      <span class="tag">Director of Data Science</span>
+      <span class="tag">Director of Engineering</span>
+      <span class="tag">Director of AI / ML</span>
+    </div>
+
+    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:12px;">Priority Segments</p>
+    <div class="cards three">
+      <div class="card accent-top">
+        <div class="card-eyebrow">Core Segment</div>
+        <div class="card-title">Healthcare Providers &amp; Health Systems</div>
+        <div class="card-body">Providers and home-care organizations modernizing on AI, interoperability, and clinical-grade data platforms. High relevance for PrismAI and Interoperability 2.0, where deals span IT, clinical operations, informatics, and platform leaders. Strongest fit where fragmentation and care-coordination pain create urgency.</div>
+      </div>
+      <div class="card accent-top">
+        <div class="card-eyebrow">Growth Segment</div>
+        <div class="card-title">Life Sciences &amp; Biopharma</div>
+        <div class="card-body">Pharma and biopharma teams, clinical data and biomarker groups, and healthcare AI product teams. Prime territory for BioCanvas (trial recruitment) and multimodal intelligence use cases. Reinforced by Reveal's AWS/Vespa.ai programming and biopharma case studies across commercial and medical operations.</div>
+      </div>
+      <div class="card">
+        <div class="card-eyebrow">Emerging Segment</div>
+        <div class="card-title">Digital Health &amp; Healthtech Startups</div>
+        <div class="card-body">Digital-health companies and healthtech startups building AI-powered products who need production-ready infrastructure, security, and data expertise. Faster-moving buying groups led by CPOs, CTOs, and Heads of AI &mdash; a strong fit for Reveal's engineering and AI Lab offerings.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 06 GTM PRIORITIES -->
+  <div id="s06" style="padding-top:48px; margin-top:0; border-top:1px solid var(--rule);">
+    <h2 class="section-title">GTM Priorities</h2>
+    <p class="section-intro">Six plays, sequenced to convert Reveal's credibility and fresh capital into qualified pipeline.</p>
+
+    <ul class="priority-list">
+      <li>
+        <div>
+          <div class="priority-item-title">Lead every outreach with a proof point, not a pitch</div>
+          <div class="priority-item-body">Reveal's published results — $1M+ biopharma savings, 20M+ users on an AWS-based platform, named AWS/Genentech/Moderna programming — are the opening credential. Senior healthcare buyers don't need convincing the work is real; they need a reason to take the meeting. Anchor every first touch on the most relevant proof.</div>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="priority-item-title">Use AWS and Cipher Collective as the primary warm-path source</div>
+          <div class="priority-item-body">The strongest routes into health-system and life-sciences leaders run through AWS co-sell partner managers and the ECG Cipher Collective network. Vieu maps these relationships in week one so partner-sourced demand becomes ranked, workable accounts instead of an unqualified pile.</div>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="priority-item-title">Build stakeholder maps for PrismAI and interoperability deals</div>
+          <div class="priority-item-body">Data and platform deals stall when IT, data, analytics, and business sponsors aren't aligned. Vieu maps the technical and business decision-makers needed for consensus on each account, so your team orchestrates the committee rather than selling one-threaded.</div>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="priority-item-title">Run BioCanvas as a focused life-sciences track</div>
+          <div class="priority-item-body">Clinical-trial recruitment demands credibility with pharma, biotech, and trial-operations teams. Vieu directs effort to accounts with the strongest trial-recruitment pain and surfaces warm routes into research, clinical-operations, and data leaders — turning technical curiosity into qualified opportunity.</div>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="priority-item-title">Target accounts by technographic signal</div>
+          <div class="priority-item-body">Across your top 100 accounts, Vieu surfaces the platforms in use — competitive and complementary — and who owns them. Prioritize organizations whose data-infrastructure, interoperability, or AI-readiness gaps give them a concrete reason to evaluate Reveal before you say a word.</div>
+        </div>
+      </li>
+      <li>
+        <div>
+          <div class="priority-item-title">Lead security-conscious buyers with trust-first entry</div>
+          <div class="priority-item-body">Reveal already positions security and governance as differentiators ("HIPAA and SOC 2 aren't enough"). Risk-aware buyers evaluate vendors through a high-trust lens, so warm, relationship-driven introductions convert far better than cold outreach into these accounts.</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- 07 WHAT WE NEED FROM YOU -->
+  <div class="section" id="s07">
+    <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">Getting Started</div>
+    <h2 class="section-title">What We Need From You</h2>
+    <p class="section-intro">We have done the research. A few specific inputs from your side sharpen the work significantly. These are not open questions — they are gaps in our picture that you can close in the kickoff call.</p>
+
+    <table class="data-table" style="margin-bottom:36px;">
+      <thead>
+        <tr>
+          <th>What we need</th>
+          <th>Why it matters</th>
+          <th>From whom</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Named target account list</strong>: your current priority healthcare and life-sciences accounts, even rough</td>
+          <td>Vieu's pre-kickoff mapping is strongest when built against accounts you already care about, not a generic ICP list</td>
+          <td><span class="tbd">Reveal lead — TBD</span></td>
+        </tr>
+        <tr>
+          <td><strong>LinkedIn CSV</strong> for each team member</td>
+          <td>Mapping the full connection graph of your leadership lets Vieu's graph surface warm paths far more accurately</td>
+          <td><span class="tbd">Reveal lead — TBD</span></td>
+        </tr>
+        <tr>
+          <td><strong>Corporate network</strong></td>
+          <td>The complete corporate network is pivotal to defining enterprise scope and lets Vieu construct the full universe of connections</td>
+          <td><span class="tbd">Reveal lead — TBD</span></td>
+        </tr>
+        <tr>
+          <td><strong>ICP &amp; buyer persona confirmation</strong></td>
+          <td>Confirms the personas and segments in this brief so Vieu surfaces only the most relevant, accurate buyers</td>
+          <td><span class="tbd">Reveal lead — TBD</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="font-size:12px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-soft); margin-top:36px; margin-bottom:16px;">Important Links</div>
+    <div style="display:flex; flex-direction:column; gap:0; border:1px solid var(--rule); border-radius:8px; overflow:hidden;">
+
+      <div style="display:grid; grid-template-columns:200px 1fr auto; align-items:center; padding:16px 20px; background:var(--white); border-bottom:1px solid var(--rule); gap:16px;">
+        <div style="font-size:13px; font-weight:600; color:var(--ink);">Vieu Platform Login</div>
+        <div style="font-size:13px; color:var(--ink-soft);">Access your account, run searches, and activate warm paths</div>
+        <a href="https://www.vieu.com/login" target="_blank" style="font-size:11px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); border:1.5px solid var(--accent); border-radius:4px; padding:6px 14px; text-decoration:none; white-space:nowrap;">Log In &rarr;</a>
+      </div>
+
+      <div style="display:grid; grid-template-columns:200px 1fr auto; align-items:center; padding:16px 20px; background:var(--paper); border-bottom:1px solid var(--rule); gap:16px;">
+        <div style="font-size:13px; font-weight:600; color:var(--ink);">Onboarding Document</div>
+        <div style="font-size:13px; color:var(--ink-soft);">Your full onboarding guide including ICP setup, platform walkthrough, and first-week checklist</div>
+        <a href="#" target="_blank" style="font-size:11px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold); border:1.5px dashed var(--gold); border-radius:4px; padding:6px 14px; text-decoration:none; white-space:nowrap;">Link TBD &rarr;</a>
+      </div>
+
+      <div style="display:grid; grid-template-columns:200px 1fr; align-items:start; padding:20px 20px; background:var(--white); gap:16px;">
+        <div style="font-size:13px; font-weight:600; color:var(--ink); padding-top:2px;">Upload LinkedIn CSV</div>
+        <div>
+          <div style="font-size:13px; color:var(--ink-soft); margin-bottom:14px;">Uploading your LinkedIn connections significantly expands the warm paths Vieu can surface. Follow these steps to export and upload your connections file.</div>
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            <div style="display:flex; gap:12px; align-items:flex-start;">
+              <span style="flex-shrink:0; width:22px; height:22px; background:var(--accent-lt); color:var(--accent); border-radius:4px; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center;">1</span>
+              <span style="font-size:13px; color:var(--ink-mid); line-height:1.55;">Go to <strong>linkedin.com</strong> and click <strong>Me</strong> in the top navigation, then select <strong>Settings &amp; Privacy</strong></span>
+            </div>
+            <div style="display:flex; gap:12px; align-items:flex-start;">
+              <span style="flex-shrink:0; width:22px; height:22px; background:var(--accent-lt); color:var(--accent); border-radius:4px; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center;">2</span>
+              <span style="font-size:13px; color:var(--ink-mid); line-height:1.55;">Under the <strong>Data privacy</strong> section, click <strong>Get a copy of your data</strong></span>
+            </div>
+            <div style="display:flex; gap:12px; align-items:flex-start;">
+              <span style="flex-shrink:0; width:22px; height:22px; background:var(--accent-lt); color:var(--accent); border-radius:4px; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center;">3</span>
+              <span style="font-size:13px; color:var(--ink-mid); line-height:1.55;">Select <strong>Connections</strong> and click <strong>Request archive</strong>. LinkedIn will email you a download link within 10 minutes</span>
+            </div>
+            <div style="display:flex; gap:12px; align-items:flex-start;">
+              <span style="flex-shrink:0; width:22px; height:22px; background:var(--accent-lt); color:var(--accent); border-radius:4px; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center;">4</span>
+              <span style="font-size:13px; color:var(--ink-mid); line-height:1.55;">Download the file and locate <strong>Connections.csv</strong> inside the archive</span>
+            </div>
+            <div style="display:flex; gap:12px; align-items:flex-start;">
+              <span style="flex-shrink:0; width:22px; height:22px; background:var(--accent-lt); color:var(--accent); border-radius:4px; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center;">5</span>
+              <span style="font-size:13px; color:var(--ink-mid); line-height:1.55;">Log in to Vieu, go to <strong>Settings</strong>, and upload <strong>Connections.csv</strong> under the LinkedIn import section. Each team member should complete this step</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="doc-footer">
+    <div class="footer-left">
+      <strong>Reveal HealthTech GTM Strategy Brief</strong><br>
+      Prepared by Vieu · July 2026 · Confidential<br>
+      Contact: vermaa@vieu.com · Built on 9B Executive Relationships
+    </div>
+    <div class="footer-vieu">vieu</div>
+  </div>
+
+</div>
+</body>
+</html>
