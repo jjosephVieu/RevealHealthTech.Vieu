@@ -39,7 +39,7 @@
   .cover-title { font-family: var(--serif); font-size: clamp(44px, 6vw, 62px); line-height: 1.07; color: var(--ink); margin-bottom: 10px; }
   .cover-title em { font-style: italic; color: var(--accent); }
   .cover-sub { font-size: 17px; color: var(--ink-mid); font-weight: 300; margin-bottom: 36px; max-width: 560px; }
-  .cover-meta { display: flex; gap: 32px; flex-wrap: wrap; }
+  .cover-meta { display: grid; grid-template-columns: repeat(2, max-content); gap: 24px 64px; align-items: start; }
   .cover-meta-item { display: flex; flex-direction: column; gap: 2px; }
   .cover-meta-label { font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
   .cover-meta-value { font-size: 13px; font-weight: 500; color: var(--ink); }
@@ -154,6 +154,7 @@
     .page { padding: 0 20px 60px; }
     .cards, .cards.three, .two-col, .two-col.wide, .pillars { grid-template-columns: 1fr; }
     .stat-strip { grid-template-columns: 1fr; }
+    .cover-meta { grid-template-columns: 1fr; }
     .cover-title { font-size: 36px; }
   }
 </style>
@@ -181,7 +182,7 @@
       </div>
       <div class="cover-meta-item">
         <span class="cover-meta-label">Prepared for</span>
-        <span class="cover-meta-value">Reveal HealthTech</span>
+        <span class="cover-meta-value">Reveal HealthTech &amp; Vespa AI</span>
       </div>
       <div class="cover-meta-item">
         <span class="cover-meta-label">Date</span>
@@ -189,7 +190,7 @@
       </div>
       <div class="cover-meta-item">
         <span class="cover-meta-label">Engagement</span>
-        <span class="cover-meta-value">AWS BOX Milestone 3 · 2 months</span>
+        <span class="cover-meta-value">AWS BOX Milestone 3 · 4 months</span>
       </div>
     </div>
   </div>
@@ -197,7 +198,7 @@
   <!-- 01 WELCOME + WHAT YOU GET + ENGAGEMENT PLAN -->
   <div class="section" id="s01">
     <h2 class="section-title">Welcome to the<br><em>AWS BOX Program</em></h2>
-    <p class="section-intro">Welcome aboard. Vieu is your go-to-market partner for this AWS BOX Milestone 3 engagement. The program pairs AWS's co-sell infrastructure with Vieu's relationship intelligence, giving your team the fastest, most credible path into the healthcare and life-sciences accounts where Reveal's AI-transformation work lands best. Milestone 3 is built around two headline capabilities — deep technographic intelligence and verified contact data — applied across your top 100 target accounts.</p>
+    <p class="section-intro">Welcome aboard. Vieu is your go-to-market partner for this AWS BOX Milestone 3 engagement. The program pairs AWS's co-sell infrastructure with Vieu's relationship intelligence, giving your team the fastest, most credible path into the healthcare and life-sciences accounts where Reveal's AI-transformation work lands best. Milestone 3 is built around two headline capabilities — <strong>deep technographic intelligence and verified contact data — applied across your top 100 target accounts</strong>.</p>
 
     <!-- Program banner -->
     <div style="background: var(--ink); border-radius: 10px; padding: 28px 32px; margin-bottom: 36px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px;">
@@ -247,84 +248,15 @@
       </div>
 
     </div>
-
-    <!-- Stat strip -->
-    <div class="stat-strip" style="margin-bottom:36px; grid-template-columns:repeat(2,1fr);">
-      <div class="stat-cell">
-        <div class="stat-num">100</div>
-        <div class="stat-label">Target accounts covered<br>with technographics + verified contacts</div>
-      </div>
-      <div class="stat-cell">
-        <div class="stat-num">7+</div>
-        <div class="stat-label">Enrichment data providers<br>with layered bounce verification</div>
-      </div>
-    </div>
-
-    <!-- Engagement plan / capability matrix -->
-    <div class="vieu-box">
-      <div class="vieu-box-label">Vieu · AWS BOX Milestone 3 Engagement</div>
-      <h3>Deep account intelligence and verified contacts, built for your top 100 accounts.</h3>
-      <p>Milestone 3 gives your team deep technographic intelligence and multi-source verified contact data across your top 100 target accounts in healthcare and life sciences. For every account, you see the platforms in play and who owns them, alongside decision-maker and influencer contacts verified across 7+ data providers — so you know which accounts to prioritize and exactly who to reach, with data your team can act on from day one.</p>
-
-      <div class="pillars">
-        <div class="pillar"><div class="pillar-text">Deep technographic intelligence</div></div>
-        <div class="pillar"><div class="pillar-text">Verified decision-maker contacts</div></div>
-        <div class="pillar"><div class="pillar-text">Top 100 account coverage</div></div>
-      </div>
-
-      <div class="del-matrix-wrap">
-      <table class="del-matrix">
-        <thead>
-          <tr>
-            <th class="label-col"></th>
-            <th class="delivers-col">Vieu Features</th>
-            <th class="access-col">Your Access</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="label-col"><div class="row-label-wrap"><span class="row-num">01</span><div class="row-label-inner"><span class="row-title">Connection paths</span><span class="row-desc">Accelerate decision maker access using your company's full network</span></div></div></td>
-            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
-            <td class="icon-col"><span style="display:inline-block; width:22px; height:22px; line-height:22px; color:rgba(255,255,255,0.28); font-size:15px;">–</span></td>
-          </tr>
-          <tr>
-            <td class="label-col"><div class="row-label-wrap"><span class="row-num">02</span><div class="row-label-inner"><span class="row-title">Account plan</span><span class="row-desc">Deep account POV with contextual research aligned to your sales stages</span></div></div></td>
-            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
-            <td class="icon-col"><span style="display:inline-block; width:22px; height:22px; line-height:22px; color:rgba(255,255,255,0.28); font-size:15px;">–</span></td>
-          </tr>
-          <tr>
-            <td class="label-col"><div class="row-label-wrap"><span class="row-num">03</span><div class="row-label-inner"><span class="row-title">Stakeholder map &amp; org chart</span><span class="row-desc">Know the decision makers and influencers across all buying groups</span></div></div></td>
-            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
-            <td class="icon-col"><span style="display:inline-block; width:22px; height:22px; line-height:22px; color:rgba(255,255,255,0.28); font-size:15px;">–</span></td>
-          </tr>
-          <tr>
-            <td class="label-col"><div class="row-label-wrap"><span class="row-num">04</span><div class="row-label-inner"><span class="row-title">Opportunities</span><span class="row-desc">Identify trigger points where Vieu can drive outcomes for target accounts</span></div></div></td>
-            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
-            <td class="icon-col"><span style="display:inline-block; width:22px; height:22px; line-height:22px; color:rgba(255,255,255,0.28); font-size:15px;">–</span></td>
-          </tr>
-          <tr>
-            <td class="label-col"><div class="row-label-wrap"><span class="row-num">05</span><div class="row-label-inner"><span class="row-title">Technographics</span><span class="row-desc">Know who&#39;s using competitor or complementary tech, and in what context</span></div></div></td>
-            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
-            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
-          </tr>
-          <tr>
-            <td class="label-col"><div class="row-label-wrap"><span class="row-num">06</span><div class="row-label-inner"><span class="row-title">Verified contact details</span><span class="row-desc">Waterfall enrichment across multiple data vendors to maximize TAM coverage</span></div></div></td>
-            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
-            <td class="icon-col"><span class="mark-delivers"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span></td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-      <p style="font-size:12px; color:rgba(255,255,255,0.5); margin-top:18px; font-style:italic; line-height:1.6;">Technographics and verified contacts are the core Milestone 3 deliverables from Vieu and are included in your access. Connection paths, account plans, stakeholder maps, and opportunity briefs are additional Vieu platform features, not included in this milestone — available through your Vieu CS contact. Your access to Vieu continues throughout the engagement, giving your team time to act on the intelligence and keep pipelines moving. For additional services or extended work with the Vieu team directly, speak with your Vieu CS contact.</p>
-    </div>
   </div>
 
   <!-- 02 THE MARKET MOMENT -->
   <div class="section" id="s02">
     <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">Your Market Moment</div>
     <h2 class="section-title">Here is what we found.</h2>
-    <p class="section-intro">Reveal HealthTech is at a classic post-raise inflection point. A $7.2M Series A in 2025 came with an explicit mandate to strengthen the sales network and reach more healthcare and life-sciences leaders, and 2026 has brought visible GTM expansion — BioCanvas content, AWS/Vespa.ai programming, and market-facing executive activity. That combination points to real urgency to build pipeline and executive access now, which is exactly where warm-intro GTM replaces slower cold outreach.</p>
+    <p class="section-intro">Reveal HealthTech is at a classic post-raise inflection point. A $7.2M Series A in 2025 came with an explicit mandate to strengthen the sales network and reach more healthcare and life-sciences leaders, and 2026 has brought visible GTM expansion — BioCanvas content, AWS/Vespa.ai programming, and market-facing executive activity. That combination points to real urgency to build pipeline now — prioritizing accounts by technographic intent signals and reaching the right decision-makers with verified contact data, so your team spends time only where fit and timing are real. Getting in front of those people early is where these deals are won, and that is where Vieu comes in.</p>
 
+    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Reveal HealthTech</p>
     <div class="stat-strip">
       <div class="stat-cell">
         <div class="stat-num">$7.2M</div>
@@ -340,10 +272,41 @@
       </div>
     </div>
 
-    <div class="pull-quote">
-      <p>"The funding will help Reveal strengthen its sales network and extend its reach to more healthcare and life sciences leaders — while joining ECG Management Consultants' Cipher Collective, an AI partner network to transform care delivery."</p>
-      <cite>Vieu Account Intelligence · Reveal HealthTech Series A</cite>
+    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Vespa AI</p>
+    <div class="stat-strip">
+      <div class="stat-cell">
+        <div class="stat-num">$31M</div>
+        <div class="stat-label">Series A raised in 2023<br>led by Blossom Capital</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">10M+</div>
+        <div class="stat-label">Docker Hub downloads of<br>its open-source platform</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">20+</div>
+        <div class="stat-label">years of search &amp; AI engineering,<br>spun out of Yahoo in 2023</div>
+      </div>
     </div>
+
+    <div style="background:var(--white); border:1px solid var(--rule); border-radius:8px; padding:22px 24px;">
+      <div style="font-size:10px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); margin-bottom:14px;">What Reveal HealthTech and Vespa AI Build Together</div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:18px;">
+        <div style="border:1px solid var(--rule); border-radius:6px; padding:14px 16px;">
+          <div style="font-size:13px; font-weight:700; color:var(--ink); margin-bottom:5px;">Reveal HealthTech</div>
+          <div style="font-size:12.5px; color:var(--ink-mid); line-height:1.6;">A clinical-first, security-led AI-transformation partner for healthcare and life sciences, and an AWS Advanced Tier Partner. Brings its proprietary multimodal AI framework to the build.</div>
+        </div>
+        <div style="border:1px solid var(--rule); border-radius:6px; padding:14px 16px;">
+          <div style="font-size:13px; font-weight:700; color:var(--ink); margin-bottom:5px;">Vespa AI</div>
+          <div style="font-size:12.5px; color:var(--ink-mid); line-height:1.6;">The search-and-AI platform powering the retrieval layer, contributing hybrid search, vector search, and reranking across very large, mixed datasets.</div>
+        </div>
+      </div>
+      <div style="display:flex; align-items:baseline; gap:10px; margin-bottom:7px;">
+        <span style="font-size:16px; font-family:var(--serif); color:var(--ink); font-weight:700;">BioCanvas</span>
+        <span style="font-size:10px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft);">Multimodal Data Intelligence &middot; on AWS Marketplace</span>
+      </div>
+      <p style="font-size:13px; color:var(--ink-mid); line-height:1.7; margin:0;">Together they build <strong>BioCanvas</strong>, a multimodal intelligence accelerator that brings structured records, clinical notes, PDFs, medical images, audio, and video into one searchable canvas. Pairing Vespa AI&rsquo;s hybrid search and reranking with Reveal&rsquo;s multimodal AI framework, it targets clinical-trial recruitment, trial monitoring, medical and scientific engagement, and commercial decision-making &mdash; and deploys securely in the client&rsquo;s own cloud.</p>
+    </div>
+
   </div>
 
   <!-- 03 WHO THEY ARE -->
@@ -351,16 +314,21 @@
     <h2 class="section-title">Our Understanding of Your Business</h2>
     <p class="section-intro">This brief reflects our research into Reveal HealthTech before kickoff. The goal is to show our work and get alignment on where we have it right and where you will sharpen us.</p>
 
-    <div class="cards" style="margin-bottom: 24px;">
+    <div class="cards three" style="margin-bottom: 24px;">
       <div class="card accent-top">
         <div class="card-eyebrow">Reveal HealthTech</div>
         <div class="card-title">AI-First Healthcare &amp; Life Sciences Transformation Partner</div>
-        <div class="card-body">A specialized AI transformation partner for U.S. healthcare and life-sciences organizations. Listed on LinkedIn as IT Services &amp; IT Consulting, 51&ndash;200 employees (~84), privately held, headquartered in New York City (500 7th Ave, 8th Floor) with a broad India delivery footprint. AWS Advanced Tier Partner with a published AWS-based AI platform serving 20M+ users. Recently joined ECG Management Consultants' Cipher Collective AI partner network. Positioned around clinical-first, security-led AI across advisory, engineering, platforms, and enablement.</div>
+        <div class="card-body">A specialized AI transformation partner for U.S. healthcare and life-sciences organizations. Listed on LinkedIn as IT Services &amp; IT Consulting, 51&ndash;200 employees (~84), privately held, headquartered in New York City (500 7th Ave, 8th Floor) with a broad India delivery footprint. AWS Advanced Tier Partner with a published AWS-based AI platform serving 20M+ users. Positioned around clinical-first, security-led AI across advisory, engineering, platforms, and enablement.</div>
+      </div>
+      <div class="card accent-top">
+        <div class="card-eyebrow">Vespa AI</div>
+        <div class="card-title">The Search &amp; Retrieval Engine Behind BioCanvas</div>
+        <div class="card-body">An AI-native platform for search and retrieval over big data online. It originated in AllTheWeb (acquired by Yahoo in 2003), was open-sourced in 2017, and spun out of Yahoo as an independent company in 2023 with a $31M Series A from Blossom Capital. Vespa combines vector, text, and structured search with machine-learned ranking and real-time inference at scale &mdash; 10M+ Docker Hub downloads, used by companies such as Spotify and Wix. Within BioCanvas, it powers the hybrid search, vector search, and reranking layer.</div>
       </div>
       <div class="card accent-top">
         <div class="card-eyebrow">The Productizing Motion</div>
         <div class="card-title">From Bespoke Services to Repeatable AI Offerings</div>
-        <div class="card-body">Reveal is moving from custom healthcare AI services toward repeatable, named offerings — <strong>BioCanvas</strong> (AI-powered patient-finding for clinical trials, spanning imaging, labs, and physician notes), <strong>PrismAI</strong> (turning unstructured clinical data into insight and building intelligent agents for workflow automation), <strong>CareIQ</strong>, and <strong>AI Lab</strong>. Published case studies cite $1M+ in biopharma cost savings and, separately, $1.5M annual savings identified within 30 days, 90% lower scheduling time, and a 15% EBITDA increase.</div>
+        <div class="card-body">Reveal is moving from custom healthcare AI services toward repeatable, named offerings — <strong>BioCanvas</strong> (a multimodal intelligence accelerator built with Vespa AI, unifying clinical notes, images, and structured data for trial recruitment, monitoring, and commercial decisions), <strong>PrismAI</strong> (turning unstructured clinical data into insight and building intelligent agents for workflow automation), <strong>CareIQ</strong>, and <strong>AI Lab</strong>.</div>
       </div>
     </div>
 
@@ -377,40 +345,52 @@
         </div>
         <div>
           <div style="font-size:12px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:8px;">The competitive set you sell against</div>
-          <p style="font-size:13px; color:var(--ink-mid); line-height:1.7;">Reveal competes with larger healthcare IT services players — CitiusTech, Persistent Systems, EPAM Systems, SoftServe, and ScienceSoft — and builds on AWS, Azure, and Databricks. That means buyers often weigh Reveal against established names, which raises the value of getting into the buying committee early, through trusted paths, before an incumbent locks the conversation.</p>
+          <p style="font-size:13px; color:var(--ink-mid); line-height:1.7; margin-bottom:10px;">Reveal is weighed against larger healthcare IT services players, and builds on AWS, Azure, and Databricks:</p>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            <span style="display:inline-block; font-size:12px; font-weight:600; color:var(--ink); background:var(--paper); border:1px solid var(--rule); border-radius:999px; padding:4px 12px;">CitiusTech</span>
+            <span style="display:inline-block; font-size:12px; font-weight:600; color:var(--ink); background:var(--paper); border:1px solid var(--rule); border-radius:999px; padding:4px 12px;">Persistent Systems</span>
+            <span style="display:inline-block; font-size:12px; font-weight:600; color:var(--ink); background:var(--paper); border:1px solid var(--rule); border-radius:999px; padding:4px 12px;">EPAM Systems</span>
+            <span style="display:inline-block; font-size:12px; font-weight:600; color:var(--ink); background:var(--paper); border:1px solid var(--rule); border-radius:999px; padding:4px 12px;">SoftServe</span>
+            <span style="display:inline-block; font-size:12px; font-weight:600; color:var(--ink); background:var(--paper); border:1px solid var(--rule); border-radius:999px; padding:4px 12px;">ScienceSoft</span>
+          </div>
         </div>
       </div>
+      <div style="margin-top:18px; background:var(--accent-lt); border-left:3px solid var(--accent); border-radius:0 6px 6px 0; padding:12px 16px; font-size:13.5px; color:var(--ink); line-height:1.6;"><strong style="color:var(--accent);">Why it matters:</strong> buyers weigh Reveal against these established names &mdash; so getting into the buying committee early, before an incumbent locks the conversation, is where these deals are won.</div>
     </div>
   </div>
 
   <!-- 04 GTM CHALLENGE -->
   <div id="s04" style="padding-top:48px; margin-top:0; border-top:1px solid var(--rule);">
     <h2 class="section-title">The GTM Challenge</h2>
-    <p class="section-intro">Reveal has strong delivery credibility and a productizing story that is landing. The constraint is the same place it stalls for most specialized AI partners: getting to the right people before the conversation is already happening with a larger incumbent. Healthcare and life-sciences buying is multi-stakeholder, trust-heavy, and long. Cold outreach into clinical, data, security, and executive sponsors rarely breaks through.</p>
+    <p class="section-intro">Reveal has built strong, productized offerings &mdash; BioCanvas chief among them &mdash; and real delivery credibility. The challenge now is distribution: getting in front of the right accounts, and the right people inside them, before a larger incumbent owns the conversation. Healthcare and life-sciences buying is multi-stakeholder, trust-heavy, and long, so your team&rsquo;s time has to go only to the accounts most likely to convert &mdash; and that comes down to reading the right signals.</p>
 
-    <div class="two-col">
-      <div>
-        <table class="data-table">
-          <thead>
-            <tr><th>Where It Works</th><th>Where It Stalls</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Clinical-grade AI delivery and technical credibility</td><td>Reaching senior clinical, data, and transformation buyers early</td></tr>
-            <tr><td>Warm inbound via AWS co-sell and the Cipher Collective</td><td>Cold reach into multi-department interoperability and platform deals</td></tr>
-            <tr><td>Published proof points (BioCanvas, PrismAI, case studies)</td><td>Aligning IT, data, analytics, and business sponsors for consensus</td></tr>
-            <tr><td>Fresh Series A capital and a mandate to expand</td><td>Converting capital into qualified pipeline without scaling cold outbound</td></tr>
-            <tr><td>Ecosystem access (AWS, Genentech, Moderna, MaineHealth)</td><td>Operationalizing partner-sourced demand into ranked, workable accounts</td></tr>
-          </tbody>
-        </table>
+    <div class="pull-quote" style="margin:0 0 28px;">
+      <p>"Selling AI transformation into regulated healthcare accounts usually requires multi-stakeholder trust across clinical, operational, and executive buyers — which makes untargeted outbound inefficient and slow."</p>
+      <cite>Vieu Account Intelligence · Reveal HealthTech</cite>
+    </div>
+
+    <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">The Intent Antenna</div>
+    <p style="font-size:14px; color:var(--ink-mid); line-height:1.7; margin-bottom:20px;">Personas and target lists tell us <em>who</em> to reach. Signals tell us <em>which accounts are ready now</em>. Based on how BioCanvas is built and where it wins, these are the signals we would tune your account scoring around &mdash; the intent antenna. Confirm and sharpen them with us at kickoff.</p>
+
+    <div class="cards three" style="margin-bottom:20px;">
+      <div class="card accent-top">
+        <div class="card-eyebrow">Signal 01</div>
+        <div class="card-title">AWS AI &amp; data stack in use</div>
+        <div class="card-body">Accounts already running <strong>Amazon Bedrock, SageMaker, EC2, and S3</strong>. BioCanvas deploys straight into that stack, so these accounts carry both the infrastructure and the intent to build on AWS-native AI &mdash; making stack adoption one of the most concrete buy signals available.</div>
       </div>
-      <div>
-        <div class="pull-quote" style="margin-top:0">
-          <p>"Selling AI transformation into regulated healthcare accounts usually requires multi-stakeholder trust across clinical, operational, and executive buyers — which makes cold outbound inefficient and slow."</p>
-          <cite>Vieu Account Intelligence · Reveal HealthTech</cite>
-        </div>
-        <p style="font-size:13px; color: var(--ink-mid); line-height:1.7; margin-top:16px;">The goal is not to generate generic leads. It is to surface the right accounts with the right signals, identify the warm paths that already exist across your network, and give your team a prioritized, evidence-backed list to act on immediately.</p>
+      <div class="card accent-top">
+        <div class="card-eyebrow">Signal 02</div>
+        <div class="card-title">Heavy unstructured, multimodal data</div>
+        <div class="card-body">Accounts sitting on large volumes of clinical notes, imaging, lab results, PDFs, and audio or video &mdash; the exact data BioCanvas unifies. The more fragmented and multimodal an account&rsquo;s data, the sharper the pain it resolves.</div>
+      </div>
+      <div class="card accent-top">
+        <div class="card-eyebrow">Signal 03</div>
+        <div class="card-title">Active evaluation of alternatives</div>
+        <div class="card-body">Accounts already trialing or running competing multimodal data-intelligence, clinical-search, or trial-intelligence tools. That evaluation signals the problem is recognized and budget is already in motion.</div>
       </div>
     </div>
+
+    <div style="background:var(--accent-lt); border-left:3px solid var(--accent); border-radius:0 6px 6px 0; padding:14px 18px; font-size:13.5px; color:var(--ink); line-height:1.65;"><strong style="color:var(--accent);">Did we read your signals right?</strong> Tell us which of these genuinely make an account hot &mdash; is Amazon Bedrock or SageMaker adoption a top-tier buy signal? Which BioCanvas competitors should we watch for? &mdash; and we&rsquo;ll tune the account scoring to match, so your team works only the accounts that are ready.</div>
   </div>
 
   <!-- 05 TARGET MARKET -->
@@ -418,25 +398,19 @@
     <h2 class="section-title">Target Market &amp; Buyer Personas</h2>
     <p class="section-intro">The go-to-market covers Reveal's core segments across healthcare and life sciences. The buying groups differ by segment, but the warm-path logic is identical: map the committee, find the trusted route, lead with relevant context. Personas and segments below are drawn directly from your ICP inputs.</p>
 
-    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Buyer Personas &mdash; C-Suite</p>
-    <div class="tag-group" style="margin-bottom:16px;">
+    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Buyer Personas</p>
+    <div class="tag-group" style="margin-bottom:24px;">
       <span class="tag tier1">Chief Product Officer</span>
       <span class="tag tier1">Chief Commercial Officer</span>
       <span class="tag tier1">CTO</span>
       <span class="tag tier1">Chief AI Officer</span>
       <span class="tag tier1">Chief Data Officer</span>
-    </div>
-    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Buyer Personas &mdash; VP &amp; Head Of</p>
-    <div class="tag-group" style="margin-bottom:16px;">
       <span class="tag tier2">VP Product</span>
       <span class="tag tier2">VP Engineering</span>
       <span class="tag tier2">VP Data Science</span>
       <span class="tag tier2">Head of AI</span>
       <span class="tag tier2">Head of Product</span>
       <span class="tag tier2">Head of Digital Health</span>
-    </div>
-    <p style="font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px;">Buyer Personas &mdash; Director</p>
-    <div class="tag-group" style="margin-bottom:24px;">
       <span class="tag">Director of Product</span>
       <span class="tag">Director of Data Science</span>
       <span class="tag">Director of Engineering</span>
@@ -463,67 +437,12 @@
     </div>
   </div>
 
-  <!-- 06 GTM PRIORITIES -->
-  <div id="s06" style="padding-top:48px; margin-top:0; border-top:1px solid var(--rule);">
-    <h2 class="section-title">GTM Priorities</h2>
-    <p class="section-intro">Three priorities, sequenced from technographic account prioritization through to verified, deliverable contacts.</p>
-
-    <ul class="priority-list">
-      <li>
-        <div>
-          <div class="priority-item-title">Prioritizing target accounts by technographic signal</div>
-          <div class="priority-item-body">Across your top 100 accounts, Vieu surfaces the platforms in use — competitive and complementary — and who owns them, so you can rank accounts by the data-infrastructure, interoperability, and AI-readiness gaps that give them a concrete reason to evaluate Reveal.</div>
-        </div>
-      </li>
-      <li>
-        <div>
-          <div class="priority-item-title">Identifying key stakeholders</div>
-          <div class="priority-item-body">For each prioritized account, Vieu identifies the decision-makers and influencers who shape the buying decision — across clinical, data, IT, security, and business — so your team knows exactly who to reach.</div>
-        </div>
-      </li>
-      <li>
-        <div>
-          <div class="priority-item-title">Bounce-verified contact information</div>
-          <div class="priority-item-body">Every contact runs through waterfall enrichment across 7+ data providers and layered bounce verification before it is shared, so your team works from clean, deliverable contact data and wastes fewer touches.</div>
-        </div>
-      </li>
-    </ul>
-  </div>
 
   <!-- 07 WHAT WE NEED FROM YOU -->
   <div class="section" id="s07">
     <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;">Getting Started</div>
     <h2 class="section-title">What We Need From You</h2>
     <p class="section-intro">We have done the research. A few specific inputs from your side sharpen the work significantly. These are not open questions — they are gaps in our picture that you can close in the kickoff call.</p>
-
-    <table class="data-table" style="margin-bottom:36px;">
-      <thead>
-        <tr>
-          <th>What we need</th>
-          <th>Why it matters</th>
-          <th>From whom</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Target account list &amp; geography</strong>: your priority healthcare and life-sciences accounts and the regions they sit in</td>
-          <td>Technographic and contact enrichment runs against the specific accounts and regions you name, so coverage maps to the accounts you already care about, not a generic ICP list</td>
-          <td>Reveal HealthTech POC</td>
-        </tr>
-        <tr>
-          <td><strong>ICP criteria</strong></td>
-          <td>Sharpens who qualifies as a real buyer, so enrichment surfaces the most relevant decision-makers and influencers in each account</td>
-          <td>Reveal HealthTech POC</td>
-        </tr>
-        <tr>
-          <td><strong>Complementary / competitor tech</strong></td>
-          <td>Tells Vieu which platforms to track in each technographic profile, so you can see who competes with or amplifies Reveal inside every account</td>
-          <td>Reveal HealthTech POC</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div style="font-size:12px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-soft); margin-top:36px; margin-bottom:16px;">Important Links</div>
     <div style="display:flex; flex-direction:column; gap:0; border:1px solid var(--rule); border-radius:8px; overflow:hidden;">
 
       <div style="display:grid; grid-template-columns:200px 1fr auto; align-items:center; padding:16px 20px; background:var(--white); gap:16px;">
